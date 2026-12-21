@@ -28,7 +28,7 @@ Napravljena za učenje sa društvom preko Discord deljenja ekrana, umesto Painta
 **Iz izvornog koda** (ništa ne treba da se instalira, kompajler je već u Windowsu):
 
 ```powershell
-git clone <adresa ovog repoa>
+git clone https://github.com/pexa420/sveska.git
 cd sveska
 powershell -ExecutionPolicy Bypass -File napravi.ps1
 ```
