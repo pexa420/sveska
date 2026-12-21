@@ -1,0 +1,5 @@
+*.exe
+*.WebView2/
+node_modules/
+izdanje/
+*.zip

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="sr-Latn">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob: https://podaci.example; style-src 'self' 'unsafe-inline'">
+<title>Sveska</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script type="module" src="js/main.js"></script>
+</head>
+<body>
+<main id="home"></main>
+
+<main id="book" hidden>
+  <header id="bar">
+    <div class="who">
+      <button type="button" class="ib" id="back" data-icon="back" aria-label="Sve sveske" data-tip="Sve sveske"></button>
+      <div><b id="name"></b><span id="saved" role="status"></span></div>
+    </div>
+    <div id="options" role="toolbar" aria-label="Podešavanja alata"></div>
+    <div class="end">
+      <button type="button" class="ib" id="undo" data-icon="undo" aria-label="Poništi" data-tip="Poništi" data-key="Ctrl Z"></button>
+      <button type="button" class="ib" id="redo" data-icon="redo" aria-label="Vrati" data-tip="Vrati" data-key="Ctrl Y"></button>
+      <hr>
+      <button type="button" class="ib theme" id="theme"></button>
+      <button type="button" class="ib" id="menu" data-icon="more" aria-label="Meni" data-tip="Meni"></button>
+    </div>
+  </header>
+
+  <nav id="rail" role="toolbar" aria-label="Alati" aria-orientation="vertical"></nav>
+
+  <div id="view"><div id="sheet"><div id="page"><canvas id="base"></canvas></div></div></div>
+  <canvas id="live" aria-hidden="true"></canvas>
+  <div id="turn" aria-hidden="true"></div>
+
+  <aside id="pager" aria-label="Strane i zum">
+    <button type="button" class="ib" id="all" data-icon="pages" aria-label="Sve strane" data-tip="Sve strane"></button>
+    <button type="button" class="ib" id="prev" data-icon="back" aria-label="Prethodna strana" data-tip="Prethodna strana" data-key="PgUp"></button>
+    <button type="button" id="count" aria-label="Sve strane"></button>
+    <button type="button" class="ib" id="next" data-icon="next" aria-label="Sledeća strana" data-tip="Sledeća strana" data-key="PgDn"></button>
+    <button type="button" class="ib" id="add" data-icon="newpage" aria-label="Nova strana" data-tip="Nova strana"></button>
+    <span class="gap"></span>
+    <button type="button" class="ib" id="zoomin" data-icon="zoomin" aria-label="Uvećaj" data-tip="Uvećaj"></button>
+    <button type="button" id="zoom" data-tip="Cela strana" data-key="Ctrl 0"></button>
+    <button type="button" class="ib" id="zoomout" data-icon="zoomout" aria-label="Umanji" data-tip="Umanji"></button>
+  </aside>
+</main>
+
+<div id="print"></div>
+<div id="toasts" role="status" aria-live="polite"></div>
+</body>
+</html>
